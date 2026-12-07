@@ -169,6 +169,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 128 | [Bit sets](128-bit-sets/) | ✅ |
 | 129 | [Discrete-event simulation](129-event-simulation/) | ✅ |
 | 130 | [Calendars](130-calendars/) | ✅ |
+| 131 | [Dual numbers](131-dual-numbers/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
