@@ -186,6 +186,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 145 | [Iterators](145-iterators/) | ✅ |
 | 146 | [Word count](146-wc/) | ✅ |
 | 147 | [WAV](147-wav/) | ✅ |
+| 148 | [UTF-8](148-utf8/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).

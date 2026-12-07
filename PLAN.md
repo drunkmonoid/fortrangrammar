@@ -221,7 +221,7 @@ the second haul where they build on it.
 | 145 | [x] | `145-iterators/` | An abstract iterator over phase 81's sorted table |
 | 146 | [x] | `146-wc/` | A `wc`-style tool: lines, words and bytes of files named on the command line |
 | 147 | [x] | `147-wav/` | Write a 16-bit PCM WAV with stream access and read its header back |
-| 148 | [ ] | `148-utf8/` | Decode UTF-8 bytes to code points; characters versus bytes |
+| 148 | [x] | `148-utf8/` | Decode UTF-8 bytes to code points; characters versus bytes |
 | 149 | [ ] | `149-logging/` | Levels, units, a module logger versus a logger object |
 | 150 | [ ] | `150-coverage/` | `--coverage` and gcov on a small module; exit 77 without gcov |
 | 151 | [ ] | `151-property-tests/` | Invariants for phase 121's sorts and phase 125's rationals on seeded random input |
