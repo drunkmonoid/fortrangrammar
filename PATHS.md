@@ -1,7 +1,7 @@
 # Reading orders
 
 Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phases 149–154 are in [PLAN.md](PLAN.md)
+is why that chapter comes next. Phases 150–154 are in [PLAN.md](PLAN.md)
 and have no directories yet.
 
 ## Language
@@ -102,7 +102,7 @@ From kinds and arrays to the small solvers.
 
 ## Applications
 
-Data in, a structure, a small model. Waiting on 146–149 (`wc`, WAV, UTF-8, logging).
+Data in, a structure, a small model.
 
 1. **50** — CSV, including a quoted comma.
 2. **51** — a namelist default and one environment override.
@@ -131,3 +131,7 @@ Data in, a structure, a small model. Waiting on 146–149 (`wc`, WAV, UTF-8, log
 25. **128** — a bit set, and the primes below 10 000.
 26. **129** — a queue with a fixed generator.
 27. **130** — a Julian day and the weekday of a known date.
+28. **146** — lines, words, and bytes of one file.
+29. **147** — a WAV header written and read back.
+30. **148** — UTF-8 bytes and the code points they name.
+31. **149** — a log line that a threshold can drop.
