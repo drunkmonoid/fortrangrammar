@@ -207,7 +207,7 @@ the second haul where they build on it.
 | 131 | [x] | `131-dual-numbers/` | Forward-mode automatic differentiation with overloaded operators |
 | 132 | [x] | `132-interval-arithmetic/` | Intervals with directed rounding (chapter 25) that enclose a sum |
 | 133 | [x] | `133-adaptive-quadrature/` | Recursive adaptive Simpson, error and evaluation count |
-| 134 | [ ] | `134-adaptive-ode/` | An embedded Runge–Kutta pair with step-size control |
+| 134 | [x] | `134-adaptive-ode/` | An embedded Runge–Kutta pair with step-size control |
 | 135 | [ ] | `135-stiff-ode/` | Backward Euler with Newton on a stiff problem where explicit Euler fails |
 | 136 | [ ] | `136-lu-qr/` | LU with partial pivoting and modified Gram–Schmidt QR, written by hand |
 | 137 | [ ] | `137-eigenvalues/` | Power and inverse iteration on a symmetric 3×3 with known eigenvalues |
