@@ -174,6 +174,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 133 | [Adaptive quadrature](133-adaptive-quadrature/) | ✅ |
 | 134 | [Adaptive ODE](134-adaptive-ode/) | ✅ |
 | 135 | [Stiff ODE](135-stiff-ode/) | ✅ |
+| 136 | [LU and QR](136-lu-qr/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
