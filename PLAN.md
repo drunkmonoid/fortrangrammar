@@ -210,7 +210,7 @@ the second haul where they build on it.
 | 134 | [x] | `134-adaptive-ode/` | An embedded Runge–Kutta pair with step-size control |
 | 135 | [x] | `135-stiff-ode/` | Backward Euler with Newton on a stiff problem where explicit Euler fails |
 | 136 | [x] | `136-lu-qr/` | LU with partial pivoting and modified Gram–Schmidt QR, written by hand |
-| 137 | [ ] | `137-eigenvalues/` | Power and inverse iteration on a symmetric 3×3 with known eigenvalues |
+| 137 | [x] | `137-eigenvalues/` | Power and inverse iteration on a symmetric 3×3 with known eigenvalues |
 | 138 | [ ] | `138-fft/` | Iterative radix-2 FFT checked against a direct DFT and its inverse |
 | 139 | [ ] | `139-multigrid/` | A 1-D V-cycle for phase 90's Poisson problem, residual reduction per cycle |
 | 140 | [ ] | `140-units-of-measure/` | Length, time and speed as distinct types; adding metres to seconds fails to compile |
