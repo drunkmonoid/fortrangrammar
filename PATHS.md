@@ -1,7 +1,7 @@
 # Reading orders
 
 Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phases 130–154 are in [PLAN.md](PLAN.md)
+is why that chapter comes next. Phases 131–154 are in [PLAN.md](PLAN.md)
 and have no directories yet.
 
 ## Language
@@ -88,8 +88,7 @@ From kinds and arrays to the small solvers. Waiting on 131–139
 
 ## Applications
 
-Data in, a structure, a small model. Waiting on 121–130 (sorting,
-graphs, calendars) and 146–149 (`wc`, WAV, UTF-8, logging).
+Data in, a structure, a small model. Waiting on 146–149 (`wc`, WAV, UTF-8, logging).
 
 1. **50** — CSV, including a quoted comma.
 2. **51** — a namelist default and one environment override.
@@ -108,3 +107,13 @@ graphs, calendars) and 146–149 (`wc`, WAV, UTF-8, logging).
 15. **106** — an SIR step whose compartments still sum to `N`.
 16. **107** — a 2×2 PPM round trip.
 17. **108** — a segment that hits the unit circle, and one that misses.
+18. **121** — four sorts of one array.
+19. **122** — substring search checked against `index`.
+20. **123** — a subsequence and an edit distance.
+21. **124** — 30! with no rounding.
+22. **125** — the sum of 1/k as a fraction.
+23. **126** — shortest paths, one vertex left unreachable.
+24. **127** — a build order, then a cycle.
+25. **128** — a bit set, and the primes below 10 000.
+26. **129** — a queue with a fixed generator.
+27. **130** — a Julian day and the weekday of a known date.

@@ -203,7 +203,7 @@ the second haul where they build on it.
 | 127 | [x] | `127-topological-sort/` | Kahn's algorithm on a DAG, and a cycle reported |
 | 128 | [x] | `128-bit-sets/` | Sets packed in `int64` words; a sieve of Eratosthenes on bits |
 | 129 | [x] | `129-event-simulation/` | A single-server queue driven by phase 97's generator, fixed seed |
-| 130 | [ ] | `130-calendars/` | Leap years, day of week, Julian day number, days between dates |
+| 130 | [x] | `130-calendars/` | Leap years, day of week, Julian day number, days between dates |
 | 131 | [ ] | `131-dual-numbers/` | Forward-mode automatic differentiation with overloaded operators |
 | 132 | [ ] | `132-interval-arithmetic/` | Intervals with directed rounding (chapter 25) that enclose a sum |
 | 133 | [ ] | `133-adaptive-quadrature/` | Recursive adaptive Simpson, error and evaluation count |
