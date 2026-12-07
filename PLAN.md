@@ -225,7 +225,7 @@ the second haul where they build on it.
 | 149 | [x] | `149-logging/` | Levels, units, a module logger versus a logger object |
 | 150 | [x] | `150-coverage/` | `--coverage` and gcov on a small module; exit 77 without gcov |
 | 151 | [x] | `151-property-tests/` | Invariants for phase 121's sorts and phase 125's rationals on seeded random input |
-| 152 | [ ] | `152-fuzzing/` | Random byte strings fed to phase 83's lexer: it always terminates and never crashes |
+| 152 | [x] | `152-fuzzing/` | Random byte strings fed to phase 83's lexer: it always terminates and never crashes |
 | 153 | [ ] | `153-vectorisation/` | `-fopt-info-vec` on chapter 39's loops; which vectorise and why not |
 | 154 | [ ] | `154-cache-blocking/` | Blocked versus naive matrix multiply, identical checksum |
 
