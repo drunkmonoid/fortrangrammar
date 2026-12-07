@@ -191,6 +191,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 150 | [Coverage](150-coverage/) | ✅ |
 | 151 | [Property tests](151-property-tests/) | ✅ |
 | 152 | [Fuzzing](152-fuzzing/) | ✅ |
+| 153 | [Vectorisation](153-vectorisation/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).

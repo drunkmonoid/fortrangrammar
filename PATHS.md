@@ -1,8 +1,8 @@
 # Reading orders
 
 Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phases 153–154 are in [PLAN.md](PLAN.md)
-and have no directories yet.
+is why that chapter comes next. Phase 154 is in [PLAN.md](PLAN.md)
+and has no directory yet.
 
 ## Language
 
