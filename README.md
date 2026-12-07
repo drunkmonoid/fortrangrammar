@@ -184,6 +184,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 143 | [Reference counting](143-reference-counting/) | ✅ |
 | 144 | [Matrix type](144-matrix-type/) | ✅ |
 | 145 | [Iterators](145-iterators/) | ✅ |
+| 146 | [Word count](146-wc/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
