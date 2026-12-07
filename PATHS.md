@@ -1,8 +1,7 @@
 # Reading orders
 
-Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phase 154 is in [PLAN.md](PLAN.md)
-and has no directory yet.
+Four ways through the chapters that are already in the tree. Each line
+is why that chapter comes next. Every planned phase has a directory.
 
 ## Language
 
@@ -135,3 +134,13 @@ Data in, a structure, a small model.
 29. **147** — a WAV header written and read back.
 30. **148** — UTF-8 bytes and the code points they name.
 31. **149** — a log line that a threshold can drop.
+
+## Quality
+
+What a run covers, and what the compiler did with the loops.
+
+1. **150** — the branch a test never takes.
+2. **151** — forty seeded cases, and how many failed.
+3. **152** — byte strings the lexer has to survive.
+4. **153** — which loops in chapter 39 vectorise.
+5. **154** — three products, one checksum.
