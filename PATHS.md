@@ -1,14 +1,13 @@
 # Reading orders
 
 Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phases 120–154 are in [PLAN.md](PLAN.md)
+is why that chapter comes next. Phases 121–154 are in [PLAN.md](PLAN.md)
 and have no directories yet.
 
 ## Language
 
 The language itself, then the generic, error, and parsing chapters that
-sit on top of it. Waiting on 120 (one program written five ways) and
-140–145 (types used as a design tool).
+sit on top of it. Waiting on 140–145 (types used as a design tool).
 
 1. **01** — compile a program and turn implicit typing off.
 2. **02** — how the source is read: names, comments, continuation.
@@ -52,6 +51,12 @@ sit on top of it. Waiting on 120 (one program written five ways) and
 40. **83** — tokens for `2 * (a + 10)`.
 41. **84** — the parse tree of that expression.
 42. **85** — the value of the tree.
+43. **115** — the Fortran 95 features, compiled as Fortran 95.
+44. **116** — type-bound procedures and stream I/O, compiled as Fortran 2003.
+45. **117** — `block`, submodules, and one coarray image, compiled as Fortran 2008.
+46. **118** — assumed rank and `co_sum`, compiled as Fortran 2018.
+47. **119** — the oldest `-std` that still accepts each early example.
+48. **120** — one statistics program written five ways, with the same output.
 
 ## Numerics
 
