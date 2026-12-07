@@ -199,7 +199,7 @@ the second haul where they build on it.
 | 123 | [x] | `123-dynamic-programming/` | Longest common subsequence and edit distance of fixed strings |
 | 124 | [x] | `124-big-integers/` | Arbitrary-precision add and multiply; 30! exactly |
 | 125 | [x] | `125-rationals/` | A rational type with operators; the exact sum of 1/k for k = 1..10 |
-| 126 | [ ] | `126-dijkstra/` | Shortest paths with the heap of phase 77 on the graph of phase 80 |
+| 126 | [x] | `126-dijkstra/` | Shortest paths with the heap of phase 77 on the graph of phase 80 |
 | 127 | [ ] | `127-topological-sort/` | Kahn's algorithm on a DAG, and a cycle reported |
 | 128 | [ ] | `128-bit-sets/` | Sets packed in `int64` words; a sieve of Eratosthenes on bits |
 | 129 | [ ] | `129-event-simulation/` | A single-server queue driven by phase 97's generator, fixed seed |
