@@ -163,6 +163,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 122 | [String search](122-string-search/) | ✅ |
 | 123 | [Dynamic programming](123-dynamic-programming/) | ✅ |
 | 124 | [Big integers](124-big-integers/) | ✅ |
+| 125 | [Rationals](125-rationals/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
