@@ -196,7 +196,7 @@ the second haul where they build on it.
 | 120 | [x] | `120-one-program-five-revisions/` | One statistics program in F77, F90, F2003, F2008 and F2018 style, identical output |
 | 121 | [x] | `121-sorting/` | Insertion, merge and quick sort, and a stable index sort, on a fixed array |
 | 122 | [x] | `122-string-search/` | Naive search and Knuth–Morris–Pratt, checked against `index` |
-| 123 | [ ] | `123-dynamic-programming/` | Longest common subsequence and edit distance of fixed strings |
+| 123 | [x] | `123-dynamic-programming/` | Longest common subsequence and edit distance of fixed strings |
 | 124 | [ ] | `124-big-integers/` | Arbitrary-precision add and multiply; 30! exactly |
 | 125 | [ ] | `125-rationals/` | A rational type with operators; the exact sum of 1/k for k = 1..10 |
 | 126 | [ ] | `126-dijkstra/` | Shortest paths with the heap of phase 77 on the graph of phase 80 |
