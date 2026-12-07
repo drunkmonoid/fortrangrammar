@@ -214,7 +214,7 @@ the second haul where they build on it.
 | 138 | [x] | `138-fft/` | Iterative radix-2 FFT checked against a direct DFT and its inverse |
 | 139 | [x] | `139-multigrid/` | A 1-D V-cycle for phase 90's Poisson problem, residual reduction per cycle |
 | 140 | [x] | `140-units-of-measure/` | Length, time and speed as distinct types; adding metres to seconds fails to compile |
-| 141 | [ ] | `141-state-machines/` | A transition table of procedure pointers driving a fixed event sequence |
+| 141 | [x] | `141-state-machines/` | A transition table of procedure pointers driving a fixed event sequence |
 | 142 | [ ] | `142-observers/` | An event bus with an abstract handler type and registered listeners |
 | 143 | [ ] | `143-reference-counting/` | A shared buffer with a count, released by final procedures |
 | 144 | [ ] | `144-matrix-type/` | A dense matrix type with operators, checked against `matmul` |
