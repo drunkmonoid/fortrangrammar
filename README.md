@@ -170,6 +170,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 129 | [Discrete-event simulation](129-event-simulation/) | ✅ |
 | 130 | [Calendars](130-calendars/) | ✅ |
 | 131 | [Dual numbers](131-dual-numbers/) | ✅ |
+| 132 | [Interval arithmetic](132-interval-arithmetic/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
