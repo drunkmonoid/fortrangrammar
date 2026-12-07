@@ -177,6 +177,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 136 | [LU and QR](136-lu-qr/) | ✅ |
 | 137 | [Eigenvalues](137-eigenvalues/) | ✅ |
 | 138 | [FFT](138-fft/) | ✅ |
+| 139 | [Multigrid](139-multigrid/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).

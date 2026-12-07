@@ -1,7 +1,7 @@
 # Reading orders
 
 Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phases 139–154 are in [PLAN.md](PLAN.md)
+is why that chapter comes next. Phases 140–154 are in [PLAN.md](PLAN.md)
 and have no directories yet.
 
 ## Language
@@ -60,8 +60,7 @@ sit on top of it. Waiting on 140–145 (types used as a design tool).
 
 ## Numerics
 
-From kinds and arrays to the small solvers. Waiting on 131–139
-(intervals, adaptive steps, a hand-written FFT, multigrid).
+From kinds and arrays to the small solvers.
 
 1. **03** — real kinds, because every later tolerance depends on them.
 2. **07** — column-major layout.
@@ -85,6 +84,15 @@ From kinds and arrays to the small solvers. Waiting on 131–139
 20. **98** — a product Simpson rule.
 21. **99** — series for `exp` and `erf`.
 22. **100** — golden-section search.
+23. **131** — a derivative carried beside the value.
+24. **132** — a sum of tenths that contains 1.
+25. **133** — adaptive Simpson on a narrow peak.
+26. **134** — a step size that changes.
+27. **135** — explicit Euler leaves a stiff equation.
+28. **136** — LU and QR written as loops.
+29. **137** — the largest and smallest eigenvalues.
+30. **138** — a radix-2 FFT beside the direct sum.
+31. **139** — a V-cycle on the phase 90 Poisson problem.
 
 ## Applications
 

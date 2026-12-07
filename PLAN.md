@@ -212,7 +212,7 @@ the second haul where they build on it.
 | 136 | [x] | `136-lu-qr/` | LU with partial pivoting and modified Gram–Schmidt QR, written by hand |
 | 137 | [x] | `137-eigenvalues/` | Power and inverse iteration on a symmetric 3×3 with known eigenvalues |
 | 138 | [x] | `138-fft/` | Iterative radix-2 FFT checked against a direct DFT and its inverse |
-| 139 | [ ] | `139-multigrid/` | A 1-D V-cycle for phase 90's Poisson problem, residual reduction per cycle |
+| 139 | [x] | `139-multigrid/` | A 1-D V-cycle for phase 90's Poisson problem, residual reduction per cycle |
 | 140 | [ ] | `140-units-of-measure/` | Length, time and speed as distinct types; adding metres to seconds fails to compile |
 | 141 | [ ] | `141-state-machines/` | A transition table of procedure pointers driving a fixed event sequence |
 | 142 | [ ] | `142-observers/` | An event bus with an abstract handler type and registered listeners |
