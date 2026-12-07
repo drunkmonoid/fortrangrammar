@@ -223,7 +223,7 @@ the second haul where they build on it.
 | 147 | [x] | `147-wav/` | Write a 16-bit PCM WAV with stream access and read its header back |
 | 148 | [x] | `148-utf8/` | Decode UTF-8 bytes to code points; characters versus bytes |
 | 149 | [x] | `149-logging/` | Levels, units, a module logger versus a logger object |
-| 150 | [ ] | `150-coverage/` | `--coverage` and gcov on a small module; exit 77 without gcov |
+| 150 | [x] | `150-coverage/` | `--coverage` and gcov on a small module; exit 77 without gcov |
 | 151 | [ ] | `151-property-tests/` | Invariants for phase 121's sorts and phase 125's rationals on seeded random input |
 | 152 | [ ] | `152-fuzzing/` | Random byte strings fed to phase 83's lexer: it always terminates and never crashes |
 | 153 | [ ] | `153-vectorisation/` | `-fopt-info-vec` on chapter 39's loops; which vectorise and why not |
