@@ -189,6 +189,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 148 | [UTF-8](148-utf8/) | ✅ |
 | 149 | [Logging](149-logging/) | ✅ |
 | 150 | [Coverage](150-coverage/) | ✅ |
+| 151 | [Property tests](151-property-tests/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
