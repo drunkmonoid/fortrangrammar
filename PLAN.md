@@ -218,7 +218,7 @@ the second haul where they build on it.
 | 142 | [x] | `142-observers/` | An event bus with an abstract handler type and registered listeners |
 | 143 | [x] | `143-reference-counting/` | A shared buffer with a count, released by final procedures |
 | 144 | [x] | `144-matrix-type/` | A dense matrix type with operators, checked against `matmul` |
-| 145 | [ ] | `145-iterators/` | An abstract iterator over phase 81's sorted table |
+| 145 | [x] | `145-iterators/` | An abstract iterator over phase 81's sorted table |
 | 146 | [ ] | `146-wc/` | A `wc`-style tool: lines, words and bytes of files named on the command line |
 | 147 | [ ] | `147-wav/` | Write a 16-bit PCM WAV with stream access and read its header back |
 | 148 | [ ] | `148-utf8/` | Decode UTF-8 bytes to code points; characters versus bytes |

@@ -1,13 +1,13 @@
 # Reading orders
 
 Three ways through the chapters that are already in the tree. Each line
-is why that chapter comes next. Phases 145–154 are in [PLAN.md](PLAN.md)
+is why that chapter comes next. Phases 146–154 are in [PLAN.md](PLAN.md)
 and have no directories yet.
 
 ## Language
 
 The language itself, then the generic, error, and parsing chapters that
-sit on top of it. Waiting on 140–145 (types used as a design tool).
+sit on top of it.
 
 1. **01** — compile a program and turn implicit typing off.
 2. **02** — how the source is read: names, comments, continuation.
@@ -57,6 +57,12 @@ sit on top of it. Waiting on 140–145 (types used as a design tool).
 46. **118** — assumed rank and `co_sum`, compiled as Fortran 2018.
 47. **119** — the oldest `-std` that still accepts each early example.
 48. **120** — one statistics program written five ways, with the same output.
+49. **140** — a speed, and a sum the compiler rejects.
+50. **141** — events driving a table of procedure pointers.
+51. **142** — two handlers on one bus.
+52. **143** — a buffer freed once.
+53. **144** — a matrix product checked against `matmul`.
+54. **145** — an iterator that skips odd keys.
 
 ## Numerics
 
