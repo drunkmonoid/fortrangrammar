@@ -194,7 +194,7 @@ the second haul where they build on it.
 | 118 | [x] | `118-fortran-2018/` | Assumed rank, teams, events, `implicit none (external)`, built with `-std=f2018` |
 | 119 | [x] | `119-minimum-standard/` | A script that reports the oldest `-std` each example in chapters 01–30 accepts |
 | 120 | [x] | `120-one-program-five-revisions/` | One statistics program in F77, F90, F2003, F2008 and F2018 style, identical output |
-| 121 | [ ] | `121-sorting/` | Insertion, merge and quick sort, and a stable index sort, on a fixed array |
+| 121 | [x] | `121-sorting/` | Insertion, merge and quick sort, and a stable index sort, on a fixed array |
 | 122 | [ ] | `122-string-search/` | Naive search and Knuth–Morris–Pratt, checked against `index` |
 | 123 | [ ] | `123-dynamic-programming/` | Longest common subsequence and edit distance of fixed strings |
 | 124 | [ ] | `124-big-integers/` | Arbitrary-precision add and multiply; 30! exactly |
