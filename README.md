@@ -167,6 +167,7 @@ Requires `gfortran` 15 or newer (or another Fortran 2023 compiler) and `bash`.
 | 126 | [Dijkstra](126-dijkstra/) | ✅ |
 | 127 | [Topological sort](127-topological-sort/) | ✅ |
 | 128 | [Bit sets](128-bit-sets/) | ✅ |
+| 129 | [Discrete-event simulation](129-event-simulation/) | ✅ |
 
 The remaining phases of the first continuation, a second haul in phases
 75–114, and a third haul in phases 115–154 are listed in [PLAN.md](PLAN.md).
